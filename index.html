@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Simulcast Auctions — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header container">
+    <div class="brand">Simulcast</div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="auctions.html">Auctions</a>
+      <a href="financing.html">Financing</a>
+      <a href="news.html">News</a>
+      <a href="dashboard.html" class="btn-ghost">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="left">
+        <h1 id="hero-title">Bid live on dealership auctions — from anywhere</h1>
+        <p class="small">Join simulcast auctions, place bids in real-time, and win vehicles — all from your browser.</p>
+        <p style="margin-top:12px"><a class="btn" href="auctions.html">View Auctions</a> <a class="btn-ghost" href="signup.html">Sign up</a></p>
+      </div>
+      <div class="right card" style="min-width:260px">
+        <div class="small">Quick search</div>
+        <form onsubmit="event.preventDefault(); location.href='auctions.html'">
+          <div class="form-row"><label class="small">Make<input class="input" placeholder="Toyota"></label></div>
+          <div class="form-row"><label class="small">Model<input class="input" placeholder="Corolla"></label></div>
+          <div class="form-row"><label class="small">Location<input class="input" placeholder="City or ZIP"></label></div>
+          <div><button class="btn" type="submit">Search</button></div>
+        </form>
+      </div>
+    </section>
+
+    <section aria-labelledby="how" style="margin-top:24px">
+      <h2 id="how">How it works</h2>
+      <div class="grid grid-cols-3" style="margin-top:12px">
+        <div class="card"><strong>1. Register & Pay Deposit</strong><p class="small">Create account, verify identity, pay deposit to join auctions.</p></div>
+        <div class="card"><strong>2. Join Simulcast</strong><p class="small">Watch dealership livestream and place bids in real time.</p></div>
+        <div class="card"><strong>3. Complete Purchase</strong><p class="small">If you win, pay balance and arrange pickup or delivery.</p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured" style="margin-top:24px">
+      <h2 id="featured">Featured vehicles</h2>
+      <div id="featured-list" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:12px"></div>
+    </section>
+
+    <section style="margin-top:24px">
+      <div class="notice"><strong>Deposit info:</strong> Deposits are non-refundable in most cases. Typical deposit is 10–15% of estimated price.</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2025 Simulcast — <a href="tos.html">Terms</a> • <a href="privacy.html">Privacy</a> • <a href="accessibility.html">Accessibility</a></div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
